@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* 
+  Tailwind CSS v4 (Next.js 15+ での標準構成) をベースにした基本的な設定です。
+  上記 @import にて、Tailwind のすべてのユーティリティクラスを読み込みます。
+*/
+
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
